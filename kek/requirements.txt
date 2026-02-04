@@ -1,0 +1,9 @@
+Flask==2.3.3
+Flask-Session==0.5.0
+pyTelegramBotAPI==4.15.1
+sqlite3
+python-dotenv
+aiogram==3.*
+aiohttp
+requests
+Pillow
